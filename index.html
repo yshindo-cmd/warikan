@@ -1,14 +1,35 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
+  <link rel="canonical" href="https://warikan.enka-design-craft.workers.dev/">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>割り勘計算</title>
+  <title>【登録不要】割り勘計算ツール｜払わない人の除外・世帯ごと・端数処理も簡単</title>
+  <meta name="description" content="飲み会・旅行・キャンプの割り勘を無料で計算。ガソリン代など払わない人がいる項目の除外、大人と子どもの世帯別計算、10円・100円単位の端数調整に対応。登録不要・スマホOK。">
+  <meta property="og:title" content="スマート割り勘計算ツール">
+  <meta property="og:description" content="登録不要で使えるシンプルな割り勘計算ツール。傾斜配分や端数調整もワンタップ。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://warikan.enka-design-craft.workers.dev/">
+  <!-- 可能であれば1200x630pxのOGP画像を用意して指定 -->
+  <meta property="og:image" content="https://warikan.enka-design-craft.workers.dev/ogp.png">
+  <meta name="twitter:card" content="summary_large_image"> 
   <link rel="stylesheet" href="style.css">
+    <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "割り勘計算ツール",
+    "url": "https://warikan.enka-design-craft.workers.dev/",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Any",
+    "inLanguage": "ja",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "JPY" }
+  }
+  </script>
 </head>
 <body>
   <main class="container">
-    <h1>割り勘計算</h1>
+    <h1>割り勘計算ツール</h1>
 
     <fieldset class="modes">
       <legend class="sr-only">計算モード</legend>
@@ -20,6 +41,7 @@
 
     <!-- 全員平等に計算 -->
     <section id="panel-equal" class="panel">
+        
           <div class="share-row">
           
           <p data-role="share-msg" class="note" role="status" hidden></p>
@@ -66,11 +88,16 @@
           </div>
           <p class="note">受取・支払は、上に出ている送金額の合計です。</p>
         </details>
+        <div class="support-box">
+          <p class="support-text">メッセージお待ちしてます。</p>
+          <a class="support-link" href="https://ofuse.me/enka" target="_blank" rel="noopener noreferrer">OFUSEで応援する</a>
+        </div>
       </section>
     </section>
 
         <!-- 払わない人を選んで計算 -->
     <section id="panel-exclude" class="panel" hidden>
+
           <div class="share-row">
           <p data-role="share-msg" class="note" role="status" hidden></p>
         </div>
@@ -128,6 +155,10 @@
           </div>
           <p class="note">受取・支払は、上に出ている送金額の合計です。</p>
         </details>
+        <div class="support-box">
+          <p class="support-text">メッセージお待ちしてます。</p>
+          <a class="support-link" href="https://ofuse.me/enka" target="_blank" rel="noopener noreferrer">OFUSEで応援する</a>
+        </div>
       </section>
     </section>
 
@@ -181,7 +212,30 @@
           </div>
           <p class="note">受取・支払は、上に出ている送金額の合計です。</p>
         </details>
+        <div class="support-box">
+          <p class="support-text">メッセージお待ちしてます。</p>
+          <a class="support-link" href="https://ofuse.me/enka" target="_blank" rel="noopener noreferrer">OFUSEで応援する</a>
+        </div>
       </section>
+    </section>
+      <section class="about">
+      <h2>割り勘計算ツールの使い方</h2>
+      <p>参加人数と、各自が立て替えた金額を入れるだけで、誰が誰にいくら送金すればよいかを計算します。送金回数が少なくなるようにまとめて表示します。登録やログインは不要です。</p>
+
+      <h2>3つの計算モード</h2>
+      <h3>全員平等に計算</h3>
+      <p>飲み会など、全員が同じ金額を負担するときのモードです。</p>
+      <h3>払わない人を選んで計算</h3>
+      <p>ガソリン代や高速代など、一部の人が負担しない項目があるときに使います。項目ごとに、払わない人を選べます。</p>
+      <h3>世帯ごとに計算</h3>
+      <p>家族連れの旅行などで使います。子どもの負担割合を25%・50%・75%から選べます。</p>
+
+      <h2>よくある質問</h2>
+      <details>
+        <summary>端数はどう処理されますか？</summary>
+        <p>送金額を「そのまま」「10円単位」「100円単位」から選べます。</p>
+      </details>
+      
     </section>
   </main>
 

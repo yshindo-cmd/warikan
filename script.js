@@ -1570,8 +1570,6 @@
   createPanel(document.getElementById('panel-equal'));
   createExcludePanel(document.getElementById('panel-exclude'));
   createHouseholdPanel(document.getElementById('panel-household'));
-  setupShare(document.getElementById('panel-equal'), '全員平等に計算');
-  setupShare(document.getElementById('panel-exclude'), '払わない人を選んで計算');
-  setupShare(document.getElementById('panel-household'), '世帯ごとに計算');
+  
   onModeChange();
 })();

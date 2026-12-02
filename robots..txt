@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://warikan.enka-design-craft.workers.dev/sitemap.xml
